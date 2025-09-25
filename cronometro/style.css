@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inconsolata', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background: ;
+    background-: rgb(255, 240, 245);
+
+    --s: 79px;
+    /* control the size*/
+    --c1: #ffffff;
+    --c2: #ffd6e4;
+
+    --_g: #0000 83%, var(--c1) 85% 99%, #0000 101%;
+    background:
+        radial-gradient(27% 29% at right, var(--_g)) calc(var(--s)/ 2) var(--s),
+        radial-gradient(27% 29% at left, var(--_g)) calc(var(--s)/-2) var(--s),
+        radial-gradient(29% 27% at top, var(--_g)) 0 calc(var(--s)/ 2),
+        radial-gradient(29% 27% at bottom, var(--_g)) 0 calc(var(--s)/-2) var(--c2);
+    background-size: calc(2*var(--s)) calc(2*var(--s));
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(150deg, #f5a3f5 20%, #ca7edd 80%);
+    min-width: 50%;
+    min-height: 50%;
+    padding: 2rem;
+    gap: 1rem;
+    border-radius: 2rem;
+    box-shadow: 8px 11px 14px -1px rgba(0, 0, 0, 0.69);
+    -webkit-box-shadow: 8px 11px 14px -1px rgba(0, 0, 0, 0.69);
+    -moz-box-shadow: 8px 11px 14px -1px rgba(0, 0, 0, 0.69);
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 3rem;
+}
+
+#timer {
+    font-size: 5rem;
+    border-radius: 1rem;
+    color: #fff;
+    backdrop-filter: blur(2.2px);
+    border: 1px solid rgba(0, 0, 0, 0.01);
+    margin: 10px 0;
+    padding: 0 1rem;
+    background-color: #00000013;
+    box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.38) inset;
+    -webkit-box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.38) inset;
+    -moz-box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.38) inset;
+}
+
+button {
+    padding: 0.5rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+    margin: 20px 2px;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    transform: scale(0.9);
+}
+
+
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+}
